@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bloti Hashiv · Բլոտի Հաշիվ</title>
+  <meta name="description" content="Bloti Hashiv is a simple score keeper for Blot, the Armenian card game. Բլոտի Հաշիվ՝ բլոտի հաշիվը պահելու պարզ հավելված։">
+  <style>
+    :root {
+      --paper: #D6B16A;
+      --card: #FBF6EA;
+      --ink: #2B2620;
+      --muted: #6B5F4D;
+      --red: #C21313;
+      --line: #E6D9BC;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Armenian", "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 48px 20px 32px;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border-radius: 20px;
+      padding: 40px 32px 32px;
+      box-shadow: 0 10px 30px rgba(60, 40, 10, 0.18);
+      text-align: center;
+    }
+    h1 { margin: 0 0 2px; font-size: 30px; letter-spacing: -0.01em; }
+    .hy-name { margin: 0; font-size: 20px; color: var(--muted); }
+    .lang { text-align: left; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .lang h2 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .lang p { margin: 0 0 10px; }
+    .modes { margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+    .modes li { background: #F1E6CC; border-radius: 999px; padding: 4px 12px; font-size: 14px; }
+    .play {
+      display: inline-block;
+      margin-top: 30px;
+      background: var(--ink);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 14px 26px;
+      border-radius: 12px;
+    }
+    .play:hover, .play:focus-visible { background: #000; }
+    .play small { display: block; font-weight: 400; opacity: 0.8; font-size: 13px; }
+    footer { margin-top: 24px; font-size: 14px; color: var(--ink); text-align: center; }
+    footer a { color: var(--ink); }
+    a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bloti Hashiv</h1>
+    <p class="hy-name" lang="hy">Բլոտի Հաշիվ</p>
+
+    <section class="lang" lang="en">
+      <h2>English</h2>
+      <p>A simple score keeper for Blot, the Armenian card game. Enter each hand's points on the keypad. The app keeps the running totals, highlights the winner and lets you share the score sheet as an image.</p>
+      <ul class="modes">
+        <li>Two-player</li>
+        <li>Open blot</li>
+        <li>Bazaar blot</li>
+      </ul>
+    </section>
+
+    <section class="lang" lang="hy">
+      <h2>Հայերեն</h2>
+      <p>Պարզ և հարմար հավելված բլոտի հաշիվը պահելու համար։ Մուտքագրեք յուրաքանչյուր ձեռքի միավորները, իսկ հավելվածը կհաշվի ընդհանուր հաշիվը, ցույց կտա հաղթողին և թույլ կտա կիսվել հաշվի աղյուսակով՝ որպես նկար։</p>
+      <ul class="modes">
+        <li>Երկու հոգանոց</li>
+        <li>Բաց բլոտ</li>
+        <li>Բազառ բլոտ</li>
+      </ul>
+    </section>
+
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.blotHasiv.arsen.bloti_hashiv">
+      Get it on Google Play
+      <small lang="hy">Ներբեռնել Google Play-ից</small>
+    </a>
+  </main>
+
+  <footer>
+    <a href="https://doc-hosting.flycricket.io/bloti-hashiv-privacy-policy/cf0005e1-118a-4533-bc3e-898a82326d08/privacy">Privacy policy</a>
+    ·
+    <a href="https://doc-hosting.flycricket.io/bloti-hashiv-privacy-policy/cf0005e1-118a-4533-bc3e-898a82326d08/privacy" lang="hy">Գաղտնիության քաղաքականություն</a>
+  </footer>
+</body>
+</html>
